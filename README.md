@@ -21,13 +21,13 @@ Api 实现支付功能，大量节省集成配置时间。
 
 ## 引用-2024年10月20日
 ```java
-    //添加到全局引用库
+    //添加到全局引用库-上传云效制品仓库-或者直接下载使用
     maven {
         credentials {
-            username '5fa89b0618c17e7748e01db9'
-            password '-B(beQV]m2Ia'
+            username '云效制品仓库'
+            password '云效制品仓库'
         }
-        url 'https://packages.aliyun.com/63abf83b5d24b0d14de6363f/maven/2317867-snapshot-8x2xf4'
+        url 'https://packages.aliyun.com/云效制品仓库/maven/云效制品仓库'
     }
         
     //添加到实际引用
